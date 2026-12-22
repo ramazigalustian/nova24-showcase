@@ -59,14 +59,20 @@ backend within one coherent digital experience.
 
 ## 04 / System Architecture
 
-```mermaid
-flowchart TD
-    A[Digital Storefront] --> C[REST API]
-    B[Administration Interface] --> C
-    C --> D[Application Services]
-    D --> E[(SQLite Database)]
-    D --> F[Stripe Sandbox]
-```
+<div align="center">
+
+<img src="./nova24-architecture.svg" alt="NOVA24 Curated Orbit System Architecture" width="100%">
+
+</div>
+
+| Layer | Responsibility |
+| :--- | :--- |
+| Digital Storefront | Product discovery and checkout |
+| Administration | Product and inventory management |
+| REST API | Frontend and backend communication |
+| Application Services | Business logic and data operations |
+| SQLite | Data persistence |
+| Stripe Sandbox | Test payment integration |
 
 ## 05 / Design Philosophy
 
@@ -88,6 +94,10 @@ public presentation of the project.
 The complete implementation, internal
 documentation, database and commercial
 source code remain private.
+
+Payment integration operates in a test
+environment and is not presented as
+a live commercial payment service.
 
 ## 07 / Intellectual Property
 
