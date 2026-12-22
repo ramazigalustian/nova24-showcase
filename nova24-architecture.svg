@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">NOVA24 Curated Orbit — System Architecture</title><desc id="desc">Storefront and administration interface connect to the REST API and application services, which connect to SQLite and Stripe Sandbox.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171923"/><stop offset="1" stop-color="#302843"/></linearGradient></defs>
+<rect width="1200" height="670" rx="26" fill="#171923"/><rect x="16" y="16" width="1168" height="638" rx="17" fill="none" stroke="#564b70"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="600" y="56" font-size="20" letter-spacing="4" fill="#c9b9ed">NOVA24 / CURATED ORBIT</text>
+<g stroke="#a995cf" stroke-width="2.5" fill="none"><path d="M340 194V224H600M860 194V224H600V254"/><path d="M600 334V364"/><path d="M600 444V474H340V504M600 474H860V504"/></g>
+<g fill="#282538" stroke="#8e79b8" stroke-width="1.5"><rect x="120" y="92" width="440" height="102" rx="14"/><rect x="640" y="92" width="440" height="102" rx="14"/><rect x="350" y="254" width="500" height="80" rx="14"/><rect x="350" y="364" width="500" height="80" rx="14"/><rect x="120" y="504" width="440" height="102" rx="14"/><rect x="640" y="504" width="440" height="102" rx="14"/></g>
+<g font-size="27" font-weight="bold" fill="#f7f4ff"><text x="340" y="134">Digital Storefront</text><text x="860" y="134">Administration Interface</text><text x="600" y="303">REST API</text><text x="600" y="413">Application Services</text><text x="340" y="546">SQLite Database</text><text x="860" y="546">Stripe Sandbox</text></g>
+<g font-size="21" fill="#c9b9ed"><text x="340" y="166">Product discovery and checkout</text><text x="860" y="166">Product and inventory management</text><text x="340" y="578">Data persistence</text><text x="860" y="578">Test payment integration</text></g>
+<text x="600" y="635" font-size="13" letter-spacing="2" fill="#bcb3d0">HIGH-LEVEL ARCHITECTURE / PROJECT SHOWCASE</text>
+</g></svg>
